@@ -1,0 +1,6 @@
+title: "SQL Interview Questions and Answers: Easy to Hard, With Schemas (2027)"
+description: "SQL interview questions with answers, easy to hard: joins, GROUP BY, window functions, CTEs, recursive queries, gaps and islands, retention, median, indexes and transactions. Every query runs on an included sample schema and is tested."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
